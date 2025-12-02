@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>HopeForAll Foundation | Official Website</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: Arial, sans-serif; }
+    body { line-height: 1.6; color: #222; }
+    header { background: #0b5c4a; color: #fff; padding: 20px; position: sticky; top: 0; z-index: 10; }
+    nav { display: flex; justify-content: space-between; align-items: center; max-width: 1100px; margin: 0 auto; }
+    nav .logo { font-weight: bold; font-size: 1.2rem; }
+    nav ul { list-style: none; display: flex; gap: 15px; }
+    nav a { color: #fff; text-decoration: none; font-weight: 600; }
+    nav a:hover { text-decoration: underline; }
+
+    .hero { background: #e9f6f3; padding: 60px 20px; text-align: center; }
+    .hero h1 { font-size: 2.2rem; margin-bottom: 10px; }
+    .hero p { max-width: 700px; margin: 0 auto 20px; }
+    .btn { display: inline-block; padding: 10px 20px; border-radius: 4px; text-decoration: none; font-weight: 600; }
+    .btn-primary { background: #0b5c4a; color: #fff; }
+    .btn-secondary { background: #fff; color: #0b5c4a; border: 1px solid #0b5c4a; }
+
+    section { padding: 40px 20px; max-width: 1100px; margin: 0 auto; }
+    section h2 { margin-bottom: 15px; color: #0b5c4a; }
+    .two-column { display: flex; flex-wrap: wrap; gap: 30px; }
+    .two-column > div { flex: 1 1 280px; }
+
+    .card-list { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 20px; }
+    .card { border: 1px solid #ddd; border-radius: 6px; padding: 15px; background: #fff; }
+
+    form { display: grid; gap: 12px; max-width: 500px; }
+    label { font-weight: 600; }
+    input, textarea, select { padding: 8px; border-radius: 4px; border: 1px solid #ccc; width: 100%; }
+    textarea { min-height: 80px; resize: vertical; }
+
+    footer { background: #0b5c4a; color: #fff; text-align: center; padding: 20px; margin-top: 30px; font-size: 0.9rem; }
+
+    @media (max-width: 600px) {
+      .hero h1 { font-size: 1.8rem; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header / Navigation -->
+  <header>
+    <nav>
+      <div class="logo">HopeForAll Foundation</div>
+      <ul>
+        <li><a href="#mission">Mission</a></li>
+        <li><a href="#events">Events</a></li>
+        <li><a href="#donate">Donate</a></li>
+        <li><a href="#volunteer">Volunteer</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <h1>Creating Opportunities for Every Child</h1>
+    <p>HopeForAll is a non-profit organization dedicated to providing education, healthcare, and nutrition to underprivileged children in urban and rural communities.</p>
+    <a href="#donate" class="btn btn-primary">Donate Now</a>
+    <a href="#volunteer" class="btn btn-secondary">Become a Volunteer</a>
+  </section>
+
+  <!-- Mission Section -->
+  <section id="mission">
+    <h2>Our Mission</h2>
+    <div class="two-column">
+      <div>
+        <p>Our mission is to ensure that every child has access to quality education, basic healthcare, and nutritious food, regardless of their background or economic status.</p>
+        <p>We partner with local schools, community centers, and healthcare providers to design sustainable programs that uplift families and empower communities.</p>
+      </div>
+      <div>
+        <h3>Our Core Focus Areas</h3>
+        <ul>
+          <li>Educational support: after-school programs, tutoring, and scholarships.</li>
+          <li>Health initiatives: medical check-ups, vaccination drives, and health camps.</li>
+          <li>Nutrition programs: mid-day meals and food distribution campaigns.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Upcoming Events Section -->
+  <section id="events">
+    <h2>Upcoming Events</h2>
+    <p>Join our upcoming events to support our programs, meet our team, and connect with other supporters.</p>
+    <div class="card-list">
+      <div class="card">
+        <h3>Back-to-School Drive</h3>
+        <p><strong>Date:</strong> 15 January 2026</p>
+        <p><strong>Location:</strong> Community Hall, Sector 12</p>
+        <p>Help us collect and distribute school supplies to 500 children before the new academic year begins.</p>
+      </div>
+      <div class="card">
+        <h3>Health Camp for Kids</h3>
+        <p><strong>Date:</strong> 28 February 2026</p>
+        <p><strong>Location:</strong> Shanti Nagar Primary School</p>
+        <p>Volunteer with medical professionals to provide free health check-ups and vaccinations.</p>
+      </div>
+      <div class="card">
+        <h3>Fundraising Gala</h3>
+        <p><strong>Date:</strong> 30 March 2026</p>
+        <p><strong>Location:</strong> City Convention Center</p>
+        <p>Attend an evening of stories, music, and impact where all proceeds support our education programs.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Donation Section -->
+  <section id="donate">
+    <h2>Donate</h2>
+    <div class="two-column">
+      <div>
+        <p>Your contribution directly funds school supplies, health check-ups, and meals for children in need.</p>
+        <p>Choose a one-time or monthly gift amount that works for you. Every donation, large or small, makes a difference.</p>
+        <ul>
+          <li>₹500 – Provides notebooks and stationery for one child for a year.</li>
+          <li>₹1,500 – Covers basic health check-ups for five children.</li>
+          <li>₹3,000 – Supports mid-day meals for a classroom for one month.</li>
+        </ul>
+      </div>
+      <div>
+        <!-- In production, integrate with a secure payment gateway like Stripe, Razorpay, etc. [web:6][web:9] -->
+        <form>
+          <label for="amount">Donation Amount (₹)</label>
+          <select id="amount" name="amount">
+            <option value="500">₹500</option>
+            <option value="1500">₹1,500</option>
+            <option value="3000">₹3,000</option>
+            <option value="other">Other Amount</option>
+          </select>
+
+          <label for="name">Full Name</label>
+          <input type="text" id="name" name="name" placeholder="Enter your full name" required />
+
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" placeholder="you@example.com" required />
+
+          <label for="message">Message (optional)</label>
+          <textarea id="message" name="message" placeholder="Add a note with your donation"></textarea>
+
+          <button type="submit" class="btn btn-primary">Proceed to Secure Payment</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Volunteer Section -->
+  <section id="volunteer">
+    <h2>Volunteer Opportunities</h2>
+    <p>Share your time and skills to support our programs in education, health, and nutrition. Volunteers play a key role in reaching more children and families. [web:7][web:10][web:13]</p>
+    <div class="two-column">
+      <div>
+        <h3>Current Roles</h3>
+        <ul>
+          <li>Teaching assistant for after-school classes.</li>
+          <li>Event volunteer for donation drives and health camps.</li>
+          <li>Content and social media support.</li>
+          <li>Fundraising and outreach coordinator.</li>
+        </ul>
+      </div>
+      <div>
+        <form>
+          <label for="v-name">Full Name</label>
+          <input type="text" id="v-name" name="v-name" required />
+
+          <label for="v-email">Email</label>
+          <input type="email" id="v-email" name="v-email" required />
+
+          <label for="v-phone">Phone</label>
+          <input type="tel" id="v-phone" name="v-phone" />
+
+          <label for="v-role">Preferred Volunteer Role</label>
+          <select id="v-role" name="v-role">
+            <option>Teaching / Tutoring</option>
+            <option>Event Support</option>
+            <option>Medical / Health</option>
+            <option>Fundraising / Outreach</option>
+            <option>Other</option>
+          </select>
+
+          <label for="v-availability">Availability</label>
+          <input type="text" id="v-availability" name="v-availability" placeholder="e.g., Weekends, Weekday evenings" />
+
+          <label for="v-message">Tell us about yourself</label>
+          <textarea id="v-message" name="v-message" placeholder="Briefly share your skills and motivation"></textarea>
+
+          <button type="submit" class="btn btn-primary">Sign Up to Volunteer</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 HopeForAll Foundation · Registered Non-Profit Organization</p>
+    <p>Email: contact@hopeforall.org · Phone: +91-90000-00000</p>
+  </footer>
+
+</body>
+</html>
